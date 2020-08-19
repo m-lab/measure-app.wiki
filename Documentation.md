@@ -30,7 +30,7 @@
 5. Choose how often you want the test to be scheduled: Daily, Weekly or Custom. Daily and Weekly options will run at a random time during the chosen interval. Custom scheduling will allow you to choose specific times.
 6. If you’re setting up custom scheduling, click on Custom schedule to define the details. You can schedule periodic tests at any given time of the day and/or day of the week. M-Lab recommends not scheduling more than 4 tests per day.
 
-# Setting up the Upload feature
+# Configuring the Upload feature
 
 The M-Lab Measure extension can be optionally set up to send test results to a remote service (named measure-saver), which will store them in a PostgreSQL database. 
 
